@@ -1,2 +1,2 @@
-* Html
+* HTML
   * [HtmlConfig](HtmlConfig)
