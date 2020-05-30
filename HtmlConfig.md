@@ -1,10 +1,11 @@
 # HtmlConfig
-Loaded from `forkdown.html.config.yaml` file in the project root. Accessible in JavaScript through `Forkdown.htmlConfig`.
+Loaded from `forkdown.html.config.yaml` file in the project root.
 
 #### `defaultColumnWidth`
 * Default value: `350px`
-* LESS variable: `@fd--default-column-width`
+* LESS: `@fd--default-column-width`
+* JavaScript: `Forkdown.layout.defaultColumnWidth` (after `.init()`)
 
-Default minimum width that any article element is allowed to be. Used in column layout calculations (does not affect non-column content).
+Default minimum width that a column is allowed to be in a multi-column layout. "Small" column layouts use half this width.
 
-Must be a value that isn't relative to parent element size. `em`, `rem`, `px` and similar should work fine, maybe even `vh` (untested). Percentages won't work, they create permanent columns causing horizontal scrolling on smaller screens.
+Must be a value that isn't relative to parent element size. `em`, `rem`, `px` and similar should work fine, maybe even `vh` (untested). Percentages won't work, and, even if they did, they would just create permanent columns causing horizontal scrolling on smaller screens.
